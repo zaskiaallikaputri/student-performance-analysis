@@ -1,7 +1,7 @@
 # University Student Performance & Habits Analysis
 
 ## Project Overview
-Proyek ini mengkaji hubungan antara kebiasaan belajar, kehadiran, dan prestasi akademik mahasiswa dengan menggunakan sekitar 5.000 catatan mahasiswa.
+Proyek ini mengkaji hubungan antara kebiasaan belajar, kehadiran, dan prestasi akademik mahasiswa dengan menggunakan sekitar 5.000 data mahasiswa.
 
 ## Tujuan
 - Memahami pola-pola dalam prestasi akademik mahasiswa.
@@ -10,7 +10,7 @@ Proyek ini mengkaji hubungan antara kebiasaan belajar, kehadiran, dan prestasi a
 - Menyajikan temuan melalui visualisasi data.
 
 ## Dataset
-Kumpulan data ini berisi sekitar 5.000 catatan mahasiswa dan mencakup variabel prestasi akademik serta kebiasaan belajar.
+Kumpulan data ini berisi sekitar 5.000 data mahasiswa dan mencakup variabel prestasi akademik serta kebiasaan belajar.
 
 **Sumber:** [https://www.kaggle.com/datasets/robiulhasanjisan/university-student-performance-and-habits-dataset]
 
@@ -22,10 +22,10 @@ Kumpulan data ini berisi sekitar 5.000 catatan mahasiswa dan mencakup variabel p
 - Google Colab
 
 ## Project Workflow
-1. Pemahaman Data
-2. Pembersihan dan Persiapan Data
-3. Analisis Data Eksploratori (EDA)
-4. Visualisasi Data
+1. Data Understanding
+2. Data Cleaning and Preparation
+3. Exploratory Data Analysis (EDA)
+4. Data Visualization
 5. Temuan dan Kesimpulan
 
 ## Temuan Utama
